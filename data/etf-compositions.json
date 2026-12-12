@@ -1,18 +1,18 @@
 {
   "meta": {
-    "date": "20261211",
-    "total": 1195,
+    "date": "20261212",
+    "total": 0,
     "completed": 0,
     "failed": 1,
     "status": "failed",
-    "updatedAt": "2026-12-12T00:21:57.919Z"
+    "updatedAt": "2026-12-12T00:28:02.783Z"
   },
   "items": {},
   "failures": {
     "_batch": {
       "stage": "batch-initialization",
-      "error": "KRX 로그인 진입 버튼을 찾지 못했습니다. 현재 URL: https://data.krx.co.kr/comm/error/503.html",
-      "failedAt": "2026-12-12T00:21:57.919Z"
+      "error": "KRX ETF 목록 API 오류 (500)",
+      "failedAt": "2026-12-12T00:28:02.783Z"
     }
   }
 }
